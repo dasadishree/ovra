@@ -58,6 +58,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     wire(joinForm, 'initiative_signups', () => ({
         name: val('join-name'),
         phone: val('join-phone'),
+        interest: val('join-interest'),
+        note: val('join-note'),
         email: val('join-email')
     }), 'Sending...');
 

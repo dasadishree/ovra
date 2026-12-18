@@ -106,7 +106,7 @@
 
         <section class="bg-flat-white py-12 md:py-20 px-4 sm:px-6 md:px-10 lg:px-20">
             <div class="max-w-7xl mx-auto">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-10 lg:gap-14">
+                <div class="max-w-2xl mx-auto">
                     <div id="join-the-initiative" class="bg-white border-2 border-gray-200 p-6 md:p-8 lg:p-10 scroll-mt-24">
                         <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 tracking-tighter">Join The Initiative</h2>
                         <p class="text-base md:text-lg text-gray-600 mb-6">Join our initiative and follow us on <a class="underline text-[#be123c]" href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener">Instagram</a> for future updates!</p>
@@ -123,40 +123,20 @@
                                 <label for="join-email" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Email Address</label>
                                 <input type="email" id="join-email" name="email" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="your.email@example.com">
                             </div>
-                            <button type="submit" class="w-full btn-primary text-base md:text-lg px-6 py-4 mt-2">Join Now</button>
-                            <p class="form-status" role="status" aria-live="polite"></p>
-                        </form>
-                    </div>
-
-                    <div id="preorder" class="bg-white border-2 border-gray-200 p-6 md:p-8 lg:p-10 scroll-mt-24">
-                        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 tracking-tighter">Preorder Pads</h2>
-                        <p class="text-base md:text-lg text-gray-600 mb-6">Preorder our sustainable pads to be the first to receive our eco-friendly pads.</p>
-                        <form id="preorder-form" class="space-y-6">
                             <div>
-                                <label for="preorder-name" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Full Name</label>
-                                <input type="text" id="preorder-name" name="name" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="Enter your full name">
-                            </div>
-                            <div>
-                                <label for="preorder-email" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Email Address</label>
-                                <input type="email" id="preorder-email" name="email" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="your.email@example.com">
-                            </div>
-                            <div>
-                                <label for="preorder-product" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Pad Type</label>
-                                <select id="preorder-product" name="product" class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white">
-                                    <option value="pad-regular">Regular Pads ($12.99)</option>
-                                    <option value="pad-heavy">Heavy Flow Pads ($14.99)</option>
-                                    <option value="pad-light">Light Pads ($10.99)</option>
+                                <label for="join-interest" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">How would you like to get involved?</label>
+                                <select id="join-interest" name="interest" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white">
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="Start a Local OVRA Initiative">Start a Local OVRA Initiative</option>
+                                    <option value="Help Writing Legislature">Help Writing Legislature</option>
+                                    <option value="Hold a Menstrual Education Workshop">Hold a Menstrual Education Workshop</option>
                                 </select>
                             </div>
                             <div>
-                                <label for="preorder-quantity" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Quantity</label>
-                                <input type="number" id="preorder-quantity" name="quantity" min="1" value="1" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white">
+                                <label for="join-note" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Note (Optional)</label>
+                                <textarea id="join-note" name="note" rows="4" class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="Tell us anything else we should know"></textarea>
                             </div>
-                            <div>
-                                <label for="preorder-address" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Shipping Address</label>
-                                <input type="text" id="preorder-address" name="location" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="123 Main St, New York, NY 12345 USA">
-                            </div>
-                            <button type="submit" class="w-full btn-secondary text-base md:text-lg px-6 py-4 mt-2">Preorder</button>
+                            <button type="submit" class="w-full btn-primary text-base md:text-lg px-6 py-4 mt-2">Join Now</button>
                             <p class="form-status" role="status" aria-live="polite"></p>
                         </form>
                     </div>
