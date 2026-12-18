@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+        <title>Programs - OVRA</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        screens: {
+                        '3xl': '1920px',
+                        '4xl': '2560px',
+                        }
+                    }
+                }
+            }
+        </script>
+        <link rel="icon" href="logo.png">
+    </head>
+    <body>
+        <!-- navbar -->
+        <nav class=" relative flex items-center justify-between px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 2xl:px-20 py-2 md:py-3 lg:py-3 xl:py-4 2xl:py-4 bg-white border-b border-gray-200">
+            <div class="flex items-center gap-2 md:gap-3">
+                <a href="index.html"><h3 class="text-[#f5576c] font-bold text-xl md:text-2xl lg:text-3xl xl:text-4xl 2xl:text-5xl tracking-tighter">OVRA</h3></a>
+            </div>
+
+            <!-- desktop navbar -->
+            <ul class="hidden md:flex items-center gap-6 lg:gap-8 xl:gap-10 2xl:gap-12">
+                <li class="relative group text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer ">
+                    <a href="our-story.html" class="inline-flex items-center gap-1.5 hover:opacity-60" aria-haspopup="true">ABOUT <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg></a>
+                    <div class="nav-dropdown-menu hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-3 z-50">
+                        <ul class="bg-white border-2 border-[#333] min-w-[11rem] normal-case tracking-normal font-bold">
+                            <li><a href="our-story.html">Our Story</a></li>
+                            <li><a href="our-team.html">Our Team</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="programs.html">PROGRAMS</a></li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="news-events.html">NEWS & EVENTS</a></li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="get-involved.html">GET INVOLVED</a></li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="preorder.html">PREORDER</a></li>
+            </ul>
+
+            <div class="hidden md:flex items-center gap-2 sm:gap-4">
+                <a href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener" class="icon-btn" title="INSTAGRAM">
+                    <img src="ig.png" alt="Instagram">
+                </a>
+
+                <a href="ai.html" class="icon-btn" title="CHATBOT">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H6L4 18V4H20V16Z" fill="currentColor"/>
+                        <circle cx="8" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="12" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="16" cy="10" r="1" fill="currentColor"/>
+                    </svg>
+                </a>
+
+                <a href="get-involved.html#join-the-initiative"><button class="nav-btn">Join</button></a>
+            </div>
+
+            <!-- mobile hamburger -->
+            <button id="mobile-menu-button" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu">
+                <span class="w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+            </button>
+
+            <!--mobile side menu-->
+            <div id="mobile-menu" class="hidden fixed inset-0 bg-white z-50 flex flex-col pt-20 px-6 transform translate-x-full transition-transform duration-300 md:hidden overflow-y-auto">
+                <ul class="flex flex-col gap-4 mb-8">
+                    <li class="text-xl font-extrabold tracking-widest">
+                        <span class="block py-2">ABOUT</span>
+                        <ul class="ml-4 mb-2 flex flex-col text-base border-l-4 border-[#f5576c]">
+                            <li><a href="our-story.html" class="block py-2 pl-4">Our Story</a></li>
+                            <li><a href="our-team.html" class="block py-2 pl-4">Our Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="programs.html" class="block py-2">PROGRAMS</a></li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="news-events.html" class="block py-2">NEWS & EVENTS</a></li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="get-involved.html" class="block py-2">GET INVOLVED</a></li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="preorder.html" class="block py-2">PREORDER</a></li>
+                </ul>
+                <div class="flex flex-col gap-4">
+                    <a href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener" class="flex items-center gap-3 py-3 border-b border-gray-200">
+                        <img src="ig.png" alt="Instagram" class="w-6 h-6">
+                        <span class="font-bold">INSTAGRAM</span>
+                    </a>
+                    <a href="ai.html" class="flex items-center gap-3 py-3 border-b border-gray-200">
+                        <img src="https://static.thenounproject.com/png/1156284-200.png" alt="" class="w-6 h-6">
+                        <span class="font-bold">CHATBOT</span>
+                    </a>
+                    <a href="get-involved.html#join-the-initiative" class="nav-btn text-center">Join</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="bg-flat-tint py-10 md:py-16 lg:py-20 px-4 sm:px-6 md:px-10 lg:px-20 border-b border-gray-200">
+            <div class="max-w-5xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter leading-[0.95]">Programs</h1>
+                <p class="mt-4 text-lg md:text-xl lg:text-2xl text-gray-600 max-w-3xl leading-relaxed">How OVRA brings menstrual care, education, and creative expression to girls and women.</p>
+            </div>
+        </section>
+
+        <section id="drives" class="bg-flat-white py-12 md:py-20 px-4 sm:px-6 md:px-10 lg:px-20 scroll-mt-4">
+            <div class="max-w-5xl mx-auto">
+                <p class="text-sm uppercase tracking-widest font-bold text-[#f5576c] mb-2">Program 1</p>
+                <h2 class="text-3xl md:text-5xl font-bold tracking-tighter mb-6">Menstrual Care Drives</h2>
+                <div class="carousel" data-slider role="group" aria-roledescription="carousel" aria-label="Menstrual care drive photos" tabindex="0">
+                    <div class="carousel-viewport">
+                        <div class="carousel-slide is-active" data-slide><img src="images/care-drive-1.jpg" alt="Brown paper bags of menstrual products packed in boxes"></div>
+                        <div class="carousel-slide" data-slide><img src="images/care-drive-2.jpg" alt="Boxes of packed menstrual care bags" loading="lazy"></div>
+                        <div class="carousel-slide" data-slide><img src="images/care-drive-3.jpg" alt="A box of donated pads and menstrual products" loading="lazy"></div>
+                        <div class="carousel-slide" data-slide><img src="images/care-drive-4.jpg" alt="Volunteers with packed care bags" loading="lazy"></div>
+                        <div class="carousel-slide" data-slide><img src="images/care-drive-5.jpg" alt="Volunteers packing menstrual care bags in a classroom" loading="lazy"></div>
+                        <button type="button" class="carousel-nav prev" data-prev aria-label="Previous photo"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg></button>
+                        <button type="button" class="carousel-nav next" data-next aria-label="Next photo"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg></button>
+                    </div>
+                    <div class="carousel-dots" data-dots></div>
+                </div>
+                <div class="prose-ovra text-base md:text-lg lg:text-xl text-gray-700 mt-8 max-w-3xl">
+                    <p>Through OVRA’s menstrual care drives, we collect and distribute menstrual products and essential hygiene supplies to girls and women in underserved communities across Africa, Asia, and South America.</p>
+                    <p>Our drives aim to alleviate the financial burden of menstruation while raising awareness about period poverty and its impact on girls’ health and education. By mobilizing our local community, we hope to make menstrual care more accessible and ensure that no girl has to sacrifice her education or dignity because of her period.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="workshops" class="bg-flat-soft py-12 md:py-20 px-4 sm:px-6 md:px-10 lg:px-20 border-t border-gray-200 scroll-mt-4">
+            <div class="max-w-5xl mx-auto">
+                <p class="text-sm uppercase tracking-widest font-bold text-[#f5576c] mb-2">Program 2</p>
+                <h2 class="text-3xl md:text-5xl font-bold tracking-tighter mb-6">Middle School Menstrual Health Workshops</h2>
+                <div class="carousel" data-slider role="group" aria-roledescription="carousel" aria-label="Middle school workshop photos" tabindex="0">
+                    <div class="carousel-viewport">
+                        <div class="carousel-slide is-active" data-slide><img src="images/workshop-1.jpg" alt="Students watching a presentation on menstrual health and hygiene"></div>
+                        <div class="carousel-slide" data-slide><img src="images/workshop-2.jpg" alt="An OVRA workshop session with students seated around tables" loading="lazy"></div>
+                        <button type="button" class="carousel-nav prev" data-prev aria-label="Previous photo"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg></button>
+                        <button type="button" class="carousel-nav next" data-next aria-label="Next photo"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg></button>
+                    </div>
+                    <div class="carousel-dots" data-dots></div>
+                </div>
+                <div class="prose-ovra text-base md:text-lg lg:text-xl text-gray-700 mt-8 max-w-3xl">
+                    <p>In collaboration with PERIOD., OVRA conducts menstrual and reproductive health workshops for middle school girls, using educational resources provided by the movement to make menstrual health education more accessible and engaging.</p>
+                    <p>Our workshops cover the menstrual cycle, proper hygiene practices, common misconceptions surrounding menstruation, and recognizing symptoms that may require medical attention. We also explore the broader impact of menstrual inequity on girls’ education and opportunities worldwide.</p>
+                    <p>By creating a welcoming environment where young girls can ask questions without embarrassment, we hope to break down menstrual stigma from an early age and empower girls to better understand their bodies and advocate for their own health.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="art" class="bg-flat-white py-12 md:py-20 px-4 sm:px-6 md:px-10 lg:px-20 border-t border-gray-200 scroll-mt-4">
+            <div class="max-w-5xl mx-auto">
+                <p class="text-sm uppercase tracking-widest font-bold text-[#f5576c] mb-2">Program 3</p>
+                <h2 class="text-3xl md:text-5xl font-bold tracking-tighter mb-6">Art As Expression: Empowering Afghan Girls</h2>
+                <div class="bg-flat-tint">
+                    <img src="images/afghan-cover.jpg" alt="An Afghan girl in a black face mask holding a sign that reads Education is our right" class="mx-auto block w-full max-h-[34rem] object-contain" loading="lazy">
+                </div>
+                <div class="prose-ovra text-base md:text-lg lg:text-xl text-gray-700 mt-8 max-w-3xl">
+                    <p>In partnership with the Haq Foundation, OVRA holds art-based workshops for girls in Afghanistan, providing a creative outlet for self-expression in an environment where their educational opportunities and personal freedoms are increasingly restricted.</p>
+                    <p>Through creative drawing these virtual workshops encourage girls to explore their emotions, express their experiences, and communicate their hopes for the future. Art offers a particularly meaningful avenue for expression when girls may not have the freedom or opportunity to openly share their thoughts.</p>
+                    <p>Beyond creativity, the initiative aims to support girls’ emotional well-being and foster a sense of connection and community. At OVRA, we believe that every girl deserves the opportunity to express herself, explore her identity, and have her voice heard, regardless of her circumstances.</p>
+                </div>
+                <h3 class="text-2xl md:text-3xl font-bold tracking-tighter mt-10 mb-2">The drawings</h3>
+                <p class="text-gray-600 mb-5">Select a drawing to view it larger.</p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 md:gap-4">
+                    <button type="button" class="art-thumb" data-lightbox="afghan" data-full="images/afghan-art-1.jpg" data-alt="Drawing 1 made by a girl in the Haq Foundation workshop" aria-label="View drawing 1"><img src="images/afghan-art-1.jpg" alt="Drawing 1 made in the art workshop" loading="lazy"></button>
+                    <button type="button" class="art-thumb" data-lightbox="afghan" data-full="images/afghan-art-2.jpg" data-alt="Drawing 2 made by a girl in the Haq Foundation workshop" aria-label="View drawing 2"><img src="images/afghan-art-2.jpg" alt="Drawing 2 made in the art workshop" loading="lazy"></button>
+                    <button type="button" class="art-thumb" data-lightbox="afghan" data-full="images/afghan-art-3.jpg" data-alt="Drawing 3 made by a girl in the Haq Foundation workshop" aria-label="View drawing 3"><img src="images/afghan-art-3.jpg" alt="Drawing 3 made in the art workshop" loading="lazy"></button>
+                    <button type="button" class="art-thumb" data-lightbox="afghan" data-full="images/afghan-art-4.jpg" data-alt="Drawing 4 made by a girl in the Haq Foundation workshop" aria-label="View drawing 4"><img src="images/afghan-art-4.jpg" alt="Drawing 4 made in the art workshop" loading="lazy"></button>
+                    <button type="button" class="art-thumb" data-lightbox="afghan" data-full="images/afghan-art-5.jpg" data-alt="Drawing 5 made by a girl in the Haq Foundation workshop" aria-label="View drawing 5"><img src="images/afghan-art-5.jpg" alt="Drawing 5 made in the art workshop" loading="lazy"></button>
+                    <button type="button" class="art-thumb" data-lightbox="afghan" data-full="images/afghan-art-6.jpg" data-alt="Drawing 6 made by a girl in the Haq Foundation workshop" aria-label="View drawing 6"><img src="images/afghan-art-6.jpg" alt="Drawing 6 made in the art workshop" loading="lazy"></button>
+                </div>
+            </div>
+        </section>
+
+        <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Drawing viewer">
+            <button type="button" class="lightbox-btn lightbox-close" aria-label="Close">&times;</button>
+            <button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous drawing">&lsaquo;</button>
+            <img alt="">
+            <button type="button" class="lightbox-btn lightbox-next" aria-label="Next drawing">&rsaquo;</button>
+            <p class="lightbox-count"></p>
+        </div>
+
+        <footer class="bg-gray-50 border-t border-gray-200 pt-8 md:pt-16 pb-6 md:pb-8 px-6 md:px-12 lg:px-20">
+            <!--mobile footer -->
+            <div class="md:hidden text-center space-y-3 pb-4">
+                <h3 class="text-[#f5576c] font-bold text-2xl tracking-tighter">OVRA</h3>
+                <p class="text-gray-500 text-xs uppercase tracking-widest font-bold leading-none">Ovra Health LLC</p>
+                <p class="text-gray-400 text-xs">© 2026 OVRA. All rights reserved.</p>
+            </div>
+
+            <!--desktop footer -->
+            <div class="hidden md:block max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="space-y-4">
+                        <h3 class="text-[#f5576c] font-bold text-3xl tracking-tighter">OVRA</h3>
+                        <p class="text-gray-500 text-xs uppercase tracking-widest font-bold leading-none">Ovra Health LLC</p>
+                        <p class="text-gray-600 text-sm leading-relaxed max-w-xs">Advancing menstrual equity through sustainable and accessible pads, research, and advocacy</p>
+                    </div>
+
+                    <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-4 uppercase text-xs tracking-wider">Contact</h4>
+                            <ul class="space-y-3 text-gray-600 text-sm">
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                    <a class="hover:text-pink-500 transition-colors" href="mailto:contact@ovra.health">contact@ovra.health</a>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                    <span>Long Island, New York</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                    </svg>
+                                    <a class="hover:text-pink-500 transition-colors" href="https://www.instagram.com/ovra.health/">Instagram</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-4 uppercase text-xs tracking-wider">Explore</h4>
+                            <ul class="space-y-3 text-gray-600 text-sm">
+                                <li class="ml-5 list-disc"><a href="our-story.html" class="hover:text-pink-500 transition-colors">About: Our Story</a></li>
+                                <li class="ml-5 list-disc"><a href="our-team.html" class="hover:text-pink-500 transition-colors">About: Our Team</a></li>
+                                <li class="ml-5 list-disc"><a href="programs.html" class="hover:text-pink-500 transition-colors">Programs</a></li>
+                                <li class="ml-5 list-disc"><a href="news-events.html" class="hover:text-pink-500 transition-colors">News & Events</a></li>
+                                <li class="ml-5 list-disc"><a href="get-involved.html" class="hover:text-pink-500 transition-colors">Get Involved</a></li>
+                                <li class="ml-5 list-disc"><a href="preorder.html" class="hover:text-pink-500 transition-colors">Preorder</a></li>
+                                <li class="ml-5 list-disc"><a href="ai.html" class="hover:text-pink-500 transition-colors">AI Expert</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-gray-200">
+                    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                        <p class="text-gray-400 text-xs text-center">© 2026 OVRA. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
