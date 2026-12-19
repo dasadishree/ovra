@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+        <title>Our Team - OVRA</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        screens: {
+                        '3xl': '1920px',
+                        '4xl': '2560px',
+                        }
+                    }
+                }
+            }
+        </script>
+        <link rel="icon" href="logo.png">
+    </head>
+    <body>
+        <!-- navbar -->
+        <nav class=" relative flex items-center justify-between px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 2xl:px-20 py-2 md:py-3 lg:py-3 xl:py-4 2xl:py-4 bg-white border-b border-gray-200">
+            <div class="flex items-center gap-2 md:gap-3">
+                <a href="index.html"><h3 class="text-[#f5576c] font-bold text-xl md:text-2xl lg:text-3xl xl:text-4xl 2xl:text-5xl tracking-tighter">OVRA</h3></a>
+            </div>
+
+            <!-- desktop navbar -->
+            <ul class="hidden md:flex items-center gap-6 lg:gap-8 xl:gap-10 2xl:gap-12">
+                <li class="relative group text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer ">
+                    <a href="our-story.html" class="inline-flex items-center gap-1.5 hover:opacity-60" aria-haspopup="true">ABOUT <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg></a>
+                    <div class="nav-dropdown-menu hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-3 z-50">
+                        <ul class="bg-white border-2 border-[#333] min-w-[11rem] normal-case tracking-normal font-bold">
+                            <li><a href="our-story.html">Our Story</a></li>
+                            <li><a href="our-team.html">Our Team</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="programs.html">PROGRAMS</a></li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="news-events.html">NEWS & EVENTS</a></li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="get-involved.html">GET INVOLVED</a></li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="preorder.html">PREORDER</a></li>
+            </ul>
+
+            <div class="hidden md:flex items-center gap-2 sm:gap-4">
+                <a href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener" class="icon-btn" title="INSTAGRAM">
+                    <img src="ig.png" alt="Instagram">
+                </a>
+
+                <a href="ai.html" class="icon-btn" title="CHATBOT">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H6L4 18V4H20V16Z" fill="currentColor"/>
+                        <circle cx="8" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="12" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="16" cy="10" r="1" fill="currentColor"/>
+                    </svg>
+                </a>
+
+                <a href="get-involved.html#join-the-initiative"><button class="nav-btn">Join</button></a>
+            </div>
+
+            <!-- mobile hamburger -->
+            <button id="mobile-menu-button" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu">
+                <span class="w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-gray-800 transition-all duration-300"></span>
+            </button>
+
+            <!--mobile side menu-->
+            <div id="mobile-menu" class="hidden fixed inset-0 bg-white z-50 flex flex-col pt-20 px-6 transform translate-x-full transition-transform duration-300 md:hidden overflow-y-auto">
+                <ul class="flex flex-col gap-4 mb-8">
+                    <li class="text-xl font-extrabold tracking-widest">
+                        <span class="block py-2">ABOUT</span>
+                        <ul class="ml-4 mb-2 flex flex-col text-base border-l-4 border-[#f5576c]">
+                            <li><a href="our-story.html" class="block py-2 pl-4">Our Story</a></li>
+                            <li><a href="our-team.html" class="block py-2 pl-4">Our Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="programs.html" class="block py-2">PROGRAMS</a></li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="news-events.html" class="block py-2">NEWS & EVENTS</a></li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="get-involved.html" class="block py-2">GET INVOLVED</a></li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="preorder.html" class="block py-2">PREORDER</a></li>
+                </ul>
+                <div class="flex flex-col gap-4">
+                    <a href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener" class="flex items-center gap-3 py-3 border-b border-gray-200">
+                        <img src="ig.png" alt="Instagram" class="w-6 h-6">
+                        <span class="font-bold">INSTAGRAM</span>
+                    </a>
+                    <a href="ai.html" class="flex items-center gap-3 py-3 border-b border-gray-200">
+                        <img src="https://static.thenounproject.com/png/1156284-200.png" alt="" class="w-6 h-6">
+                        <span class="font-bold">CHATBOT</span>
+                    </a>
+                    <a href="get-involved.html#join-the-initiative" class="nav-btn text-center">Join</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="bg-flat-tint py-10 md:py-16 lg:py-20 px-4 sm:px-6 md:px-10 lg:px-20 border-b border-gray-200">
+            <div class="max-w-5xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter leading-[0.95]">Our Team</h1>
+            </div>
+        </section>
+
+        <section class="bg-flat-white py-10 md:py-16 px-4 sm:px-6 md:px-10 lg:px-20">
+            <div class="max-w-3xl mx-auto">
+                <div class="flex gap-3 mb-8 text-sm md:text-base">
+                    <a href="our-story.html" class="px-4 py-2 border-2 border-[#333] font-bold hover:bg-[#333] hover:text-white transition-colors">Our Story</a>
+                    <a href="our-team.html" class="px-4 py-2 border-2 border-[#333] font-bold bg-[#333] text-white transition-colors">Our Team</a>
+                </div>
+                <div class="text-left divide-y divide-gray-200">
+                    <div class="py-7 first:pt-0">
+                        <h2 class="text-2xl md:text-3xl font-bold tracking-tighter text-gray-900">Sarah Razack, CEO</h2>
+                        <p class="mt-3 text-base md:text-lg text-gray-700 leading-relaxed">Sarah is a youth advocate, researcher, and social entrepreneur passionate about gender equity and international development. As the founder of OVRA, she developed and filed a provisional patent application for an innovative menstrual pad prototype and spearheads the organization’s international partnerships, educational programs, humanitarian initiatives, and fundraising efforts. Her experience spans political advocacy, legal research, and nonprofit leadership, alongside presenting reproductive health research at Stony Brook University and advocating for girls’ rights at the United Nations.</p>
+                    </div>
+                    <div class="py-7 first:pt-0">
+                        <h2 class="text-2xl md:text-3xl font-bold tracking-tighter text-gray-900">Adishree Das, CTO</h2>
+                        <p class="mt-3 text-base md:text-lg text-gray-700 leading-relaxed">Passionate about technology and female empowerment, Adishree has led one of the largest female high school Hack Clubs, interned through Google’s youth program, and spoken for Être Girls. At OVRA, she brings her experience in technology and leadership to developing innovative, accessible solutions for women’s reproductive health. Adishree will be attending the University of Pennsylvania in the fall.</p>
+                    </div>
+                    <div class="py-7 first:pt-0">
+                        <h2 class="text-2xl md:text-3xl font-bold tracking-tighter text-gray-900">Chloe Wu, CRO</h2>
+                        <p class="mt-3 text-base md:text-lg text-gray-700 leading-relaxed">Chloe is a student researcher passionate about biomedical science and women’s reproductive health. Her independent research includes testing commercially available menstrual pads in the United States for potentially harmful substances and investigating novel diagnostic approaches to endometriosis, which she presented at Stony Brook University’s WIMS Conference. At OVRA, Chloe spearheads scientific research, product safety investigations, and evidence-based innovation to advance safer and more accessible menstrual care. Chloe will be attending Stanford University in the fall.</p>
+                    </div>
+                    <div class="py-7 first:pt-0">
+                        <h2 class="text-2xl md:text-3xl font-bold tracking-tighter text-gray-900">Sophy Boxuan-Xiao, CMO</h2>
+                        <p class="mt-3 text-base md:text-lg text-gray-700 leading-relaxed">Passionate about digital media and social advocacy, Sophy helps with OVRA’s marketing, community engagement, and awareness campaigns. She assists in promoting fundraising events, producing educational videos, and developing creative content that challenges menstrual stigma. Through strategic outreach and storytelling, she helps amplify OVRA’s mission and expand its impact within the wider community.</p>
+                    </div>
+                    <div class="py-7 first:pt-0">
+                        <h2 class="text-2xl md:text-3xl font-bold tracking-tighter text-gray-900">Jordan Blackman, Outreach Coordinator</h2>
+                        <p class="mt-3 text-base md:text-lg text-gray-700 leading-relaxed">Jordan facilitates OVRA’s domestic and international outreach, connecting with local middle schools and educational institutions across seven countries. She plays a key role in expanding access to menstrual health education and establishing connections with underserved communities, helping extend OVRA’s global reach.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-gray-50 border-t border-gray-200 pt-8 md:pt-16 pb-6 md:pb-8 px-6 md:px-12 lg:px-20">
+            <!--mobile footer -->
+            <div class="md:hidden text-center space-y-3 pb-4">
+                <h3 class="text-[#f5576c] font-bold text-2xl tracking-tighter">OVRA</h3>
+                <p class="text-gray-500 text-xs uppercase tracking-widest font-bold leading-none">Ovra Health LLC</p>
+                <p class="text-gray-400 text-xs">© 2026 OVRA. All rights reserved.</p>
+            </div>
+
+            <!--desktop footer -->
+            <div class="hidden md:block max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="space-y-4">
+                        <h3 class="text-[#f5576c] font-bold text-3xl tracking-tighter">OVRA</h3>
+                        <p class="text-gray-500 text-xs uppercase tracking-widest font-bold leading-none">Ovra Health LLC</p>
+                        <p class="text-gray-600 text-sm leading-relaxed max-w-xs">Advancing menstrual equity through sustainable and accessible pads, research, and advocacy</p>
+                    </div>
+
+                    <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-4 uppercase text-xs tracking-wider">Contact</h4>
+                            <ul class="space-y-3 text-gray-600 text-sm">
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                    <a class="hover:text-pink-500 transition-colors" href="mailto:contact@ovra.health">contact@ovra.health</a>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                    <span>Long Island, New York</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                    </svg>
+                                    <a class="hover:text-pink-500 transition-colors" href="https://www.instagram.com/ovra.health/">Instagram</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-4 uppercase text-xs tracking-wider">Explore</h4>
+                            <ul class="space-y-3 text-gray-600 text-sm">
+                                <li class="ml-5 list-disc"><a href="our-story.html" class="hover:text-pink-500 transition-colors">About: Our Story</a></li>
+                                <li class="ml-5 list-disc"><a href="our-team.html" class="hover:text-pink-500 transition-colors">About: Our Team</a></li>
+                                <li class="ml-5 list-disc"><a href="programs.html" class="hover:text-pink-500 transition-colors">Programs</a></li>
+                                <li class="ml-5 list-disc"><a href="news-events.html" class="hover:text-pink-500 transition-colors">News & Events</a></li>
+                                <li class="ml-5 list-disc"><a href="get-involved.html" class="hover:text-pink-500 transition-colors">Get Involved</a></li>
+                                <li class="ml-5 list-disc"><a href="preorder.html" class="hover:text-pink-500 transition-colors">Preorder</a></li>
+                                <li class="ml-5 list-disc"><a href="ai.html" class="hover:text-pink-500 transition-colors">AI Expert</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-gray-200">
+                    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                        <p class="text-gray-400 text-xs text-center">© 2026 OVRA. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

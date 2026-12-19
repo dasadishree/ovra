@@ -1,8 +1,9 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-        <title>Support & Preorder</title>
+        <title>Get Involved - OVRA</title>
         <link rel="stylesheet" href="style.css">
         <script src="https://cdn.tailwindcss.com"></script>
         <script>
@@ -21,46 +22,43 @@
     </head>
     <body>
         <!-- navbar -->
-        <nav class="relative flex items-center justify-between px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 2xl:px-20 py-2 md:py-3 lg:py-3 xl:py-4 2xl:py-4">
+        <nav class=" relative flex items-center justify-between px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 2xl:px-20 py-2 md:py-3 lg:py-3 xl:py-4 2xl:py-4 bg-white border-b border-gray-200">
             <div class="flex items-center gap-2 md:gap-3">
                 <a href="index.html"><h3 class="text-[#f5576c] font-bold text-xl md:text-2xl lg:text-3xl xl:text-4xl 2xl:text-5xl tracking-tighter">OVRA</h3></a>
             </div>
-            
+
             <!-- desktop navbar -->
             <ul class="hidden md:flex items-center gap-6 lg:gap-8 xl:gap-10 2xl:gap-12">
-                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="who-we-are.html">WHO WE ARE</a></li>
+                <li class="relative group text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer ">
+                    <a href="our-story.html" class="inline-flex items-center gap-1.5 hover:opacity-60" aria-haspopup="true">ABOUT <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg></a>
+                    <div class="nav-dropdown-menu hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-3 z-50">
+                        <ul class="bg-white border-2 border-[#333] min-w-[11rem] normal-case tracking-normal font-bold">
+                            <li><a href="our-story.html">Our Story</a></li>
+                            <li><a href="our-team.html">Our Team</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="programs.html">PROGRAMS</a></li>
                 <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="news-events.html">NEWS & EVENTS</a></li>
                 <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="get-involved.html">GET INVOLVED</a></li>
                 <li class="text-sm lg:text-base xl:text-lg 2xl:text-xl font-extrabold tracking-widest cursor-pointer hover:opacity-60"><a href="preorder.html">PREORDER</a></li>
             </ul>
 
             <div class="hidden md:flex items-center gap-2 sm:gap-4">
-                <a href="cart.html" class="icon-btn relative" title="CART">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="9" cy="21" r="1"></circle>
-                        <circle cx="20" cy="21" r="1"></circle>
-                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
-                    </svg>
-                    <span id="cart-badge" class="hidden absolute -top-1 -right-1 bg-[#f5576c] text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span>
-                </a>
-                
-                <a href="https://www.instagram.com/ovra.health/" target="_blank" class="icon-btn" title="INSTAGRAM">
+                <a href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener" class="icon-btn" title="INSTAGRAM">
                     <img src="ig.png" alt="Instagram">
                 </a>
 
-                <a href="ai.html">
-                    <button class="icon-btn" title="CHATBOT">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H6L4 18V4H20V16Z" fill="currentColor"/>
-                            <circle cx="8" cy="10" r="1" fill="currentColor"/>
-                            <circle cx="12" cy="10" r="1" fill="currentColor"/>
-                            <circle cx="16" cy="10" r="1" fill="currentColor"/>
-                        </svg>
-                    </button>
+                <a href="ai.html" class="icon-btn" title="CHATBOT">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H6L4 18V4H20V16Z" fill="currentColor"/>
+                        <circle cx="8" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="12" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="16" cy="10" r="1" fill="currentColor"/>
+                    </svg>
                 </a>
 
-                <a href="https://gofund.me/160490e01" target="_blank"><button class="nav-btn">Donate</button></a>
-                <a href="#join-the-initiative"><button class="nav-btn">Join</button></a>
+                <a href="get-involved.html#join-the-initiative"><button class="nav-btn">Join</button></a>
             </div>
 
             <!-- mobile hamburger -->
@@ -72,176 +70,84 @@
 
             <!--mobile side menu-->
             <div id="mobile-menu" class="hidden fixed inset-0 bg-white z-50 flex flex-col pt-20 px-6 transform translate-x-full transition-transform duration-300 md:hidden overflow-y-auto">
-                <ul class="flex flex-col gap-6 mb-8">
-                    <li class="text-xl font-extrabold tracking-widest"><a href="who-we-are.html" class="block py-2">WHO WE ARE</a></li>
+                <ul class="flex flex-col gap-4 mb-8">
+                    <li class="text-xl font-extrabold tracking-widest">
+                        <span class="block py-2">ABOUT</span>
+                        <ul class="ml-4 mb-2 flex flex-col text-base border-l-4 border-[#f5576c]">
+                            <li><a href="our-story.html" class="block py-2 pl-4">Our Story</a></li>
+                            <li><a href="our-team.html" class="block py-2 pl-4">Our Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="text-xl font-extrabold tracking-widest"><a href="programs.html" class="block py-2">PROGRAMS</a></li>
                     <li class="text-xl font-extrabold tracking-widest"><a href="news-events.html" class="block py-2">NEWS & EVENTS</a></li>
                     <li class="text-xl font-extrabold tracking-widest"><a href="get-involved.html" class="block py-2">GET INVOLVED</a></li>
                     <li class="text-xl font-extrabold tracking-widest"><a href="preorder.html" class="block py-2">PREORDER</a></li>
                 </ul>
                 <div class="flex flex-col gap-4">
-                    <a href="cart.html" class="flex items-center gap-3 py-3 border-b border-gray-200">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="9" cy="21" r="1"></circle>
-                            <circle cx="20" cy="21" r="1"></circle>
-                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
-                        </svg>
-                        <span class="font-bold">CART</span>
-                    </a>
-                    <a href="https://www.instagram.com/ovra.health/" target="_blank" class="flex items-center gap-3 py-3 border-b border-gray-200">
+                    <a href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener" class="flex items-center gap-3 py-3 border-b border-gray-200">
                         <img src="ig.png" alt="Instagram" class="w-6 h-6">
                         <span class="font-bold">INSTAGRAM</span>
                     </a>
-                    <a href="ai.html" target="_blank" class="flex items-center gap-3 py-3 border-b border-gray-200">
-                        <img src="https://static.thenounproject.com/png/1156284-200.png" class="w-6 h-6">
+                    <a href="ai.html" class="flex items-center gap-3 py-3 border-b border-gray-200">
+                        <img src="https://static.thenounproject.com/png/1156284-200.png" alt="" class="w-6 h-6">
                         <span class="font-bold">CHATBOT</span>
                     </a>
-                    <a href="https://gofund.me/160490e01" target="_blank" class="nav-btn text-center">Donate</a>
-                    <a href="#join-the-initiative" class="nav-btn text-center">Join</a>
+                    <a href="get-involved.html#join-the-initiative" class="nav-btn text-center">Join</a>
                 </div>
             </div>
         </nav>
 
-        <!--hero -->
-        <section class="relative py-12 md:py-16 lg:py-20 xl:py-24 2xl:py-28 px-4 sm:px-6 md:px-10 lg:px-20 xl:px-24 2xl:px-32 text-center overflow-hidden" style="background: linear-gradient(to bottom, #ffffff, #e4bacd);">
-            <div class="absolute inset-0 opacity-[0.08] z-0 pointer-events-none" style="background-image: 
-                linear-gradient(45deg, rgba(219, 39, 119, 0.2) 25%, transparent 25%),
-                linear-gradient(-45deg, rgba(219, 39, 119, 0.2) 25%, transparent 25%),
-                linear-gradient(45deg, transparent 75%, rgba(219, 39, 119, 0.2) 75%),
-                linear-gradient(-45deg, transparent 75%, rgba(219, 39, 119, 0.2) 75%);
-                background-size: 60px 60px;
-                background-position: 0 0, 0 30px, 30px -30px, -30px 0px;"></div>
-            
-            <div class="absolute inset-0 opacity-[0.05] z-0 pointer-events-none" style="background-image: 
-                linear-gradient(to right, rgba(0,0,0,0.1) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(0,0,0,0.1) 1px, transparent 1px);
-                background-size: 40px 40px;"></div>
-            <div class="absolute top-0 right-0 w-96 h-96 md:w-[500px] md:h-[500px] lg:w-[600px] lg:h-[600px] rounded-full bg-gradient-to-br from-pink-400 to-purple-400 opacity-15 blur-3xl pointer-events-none z-0"></div>
-            <div class="absolute bottom-0 left-0 w-80 h-80 md:w-[400px] md:h-[400px] lg:w-[500px] lg:h-[500px] rounded-full bg-gradient-to-tr from-purple-400 to-pink-400 opacity-15 blur-3xl pointer-events-none z-0"></div>
-            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] md:w-[400px] md:h-[400px] lg:w-[500px] lg:h-[500px] rounded-full bg-gradient-to-br from-pink-300 to-purple-300 opacity-10 blur-3xl pointer-events-none z-0"></div>
-            
-            <div class="max-w-5xl mx-auto relative z-10">
-                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl 2xl:text-9xl font-bold mb-6 md:mb-8 tracking-tighter leading-[0.9]">
-                    Support & Preorder
-                </h1>
-                <p class="text-lg md:text-xl lg:text-2xl xl:text-3xl 2xl:text-4xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
-                    Join us in our mission of supporting women's reproductive and menstrual health.
-                </p>
+        <section class="bg-flat-tint py-10 md:py-16 lg:py-20 px-4 sm:px-6 md:px-10 lg:px-20 border-b border-gray-200">
+            <div class="max-w-5xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter leading-[0.95]">Get Involved</h1>
+                <p class="mt-4 text-lg md:text-xl lg:text-2xl text-gray-600 max-w-3xl leading-relaxed">Join us in our mission of supporting women's reproductive and menstrual health.</p>
             </div>
         </section>
 
-        <!-- donate & stay updated section -->
-        <section class="relative py-16 md:py-24 px-4 sm:px-6 md:px-10 lg:px-20 xl:px-32 overflow-hidden" style="background: linear-gradient(to bottom, #ffffff, #e4bacd);">
-            <div class="absolute inset-0 opacity-[0.08] z-0 pointer-events-none" style="background-image: 
-                linear-gradient(45deg, rgba(219, 39, 119, 0.2) 25%, transparent 25%),
-                linear-gradient(-45deg, rgba(219, 39, 119, 0.2) 25%, transparent 25%),
-                linear-gradient(45deg, transparent 75%, rgba(219, 39, 119, 0.2) 75%),
-                linear-gradient(-45deg, transparent 75%, rgba(219, 39, 119, 0.2) 75%);
-                background-size: 60px 60px;
-                background-position: 0 0, 0 30px, 30px -30px, -30px 0px;"></div>
-            
-            <div class="absolute inset-0 opacity-[0.05] z-0 pointer-events-none" style="background-image: 
-                linear-gradient(to right, rgba(0,0,0,0.1) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(0,0,0,0.1) 1px, transparent 1px);
-                background-size: 40px 40px;"></div>
-
-            <div class="max-w-7xl mx-auto relative z-10">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 lg:gap-16">
-                    <!-- make a donation -->
-                    <div class="bg-white/60 backdrop-blur-sm rounded-3xl p-6 md:p-8 lg:p-10 border border-gray-200/50 shadow-xl hover:shadow-2xl transition-shadow">
-                        <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 tracking-tighter">Make a Donation</h2>
-                        <p class="text-base md:text-lg lg:text-xl text-gray-600 leading-relaxed mb-6 md:mb-8">Support our mission with a donation helping us manufacture and distribute eco-friendly pads and reproductive resources to women in need worldwide.</p>
-                        <a href="https://gofund.me/160490e01" target="_blank" class="inline-block">
-                            <button class="btn-primary text-base md:text-lg lg:text-xl px-6 md:px-8 lg:px-10 py-3 md:py-4 lg:py-5 w-full md:w-auto">Donate Now</button>
-                        </a>
-                    </div>
-
-                    <!-- stay updated -->
-                    <div class="bg-white/60 backdrop-blur-sm rounded-3xl p-6 md:p-8 lg:p-10 border border-gray-200/50 shadow-xl hover:shadow-2xl transition-shadow">
-                        <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 tracking-tighter">Stay Updated</h2>
-                        <p class="text-base md:text-lg lg:text-xl text-gray-600 leading-relaxed mb-6 md:mb-8">Follow us on Instagram to stay connected with our latest initiatives, impact stories, and opportunities to get involved in our mission.</p>
-                        <a href="https://www.instagram.com/ovra.health/" target="_blank" class="inline-block w-full md:w-auto">
-                            <button class="btn-secondary text-base md:text-lg lg:text-xl px-6 md:px-8 lg:px-10 py-3 md:py-4 lg:py-5 flex items-center justify-center gap-3 w-full md:w-auto">
-                                <svg class="w-5 h-5 md:w-6 md:h-6 lg:w-7 lg:h-7" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>                           
-                                </svg>
-                                <span>Follow @ovra.health</span>
-                            </button>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- forms section -->
-        <section id="forms-section" class="relative py-16 md:py-24 px-4 sm:px-6 md:px-10 lg:px-20 overflow-hidden" style="background: linear-gradient(to bottom, #ffffff, #e4bacd);">
-            <div class="absolute inset-0 opacity-[0.08] z-0 pointer-events-none" style="background-image: 
-                linear-gradient(45deg, rgba(219, 39, 119, 0.2) 25%, transparent 25%),
-                linear-gradient(-45deg, rgba(219, 39, 119, 0.2) 25%, transparent 25%),
-                linear-gradient(45deg, transparent 75%, rgba(219, 39, 119, 0.2) 75%),
-                linear-gradient(-45deg, transparent 75%, rgba(219, 39, 119, 0.2) 75%);
-                background-size: 60px 60px;
-                background-position: 0 0, 0 30px, 30px -30px, -30px 0px;"></div>
-            
-            <div class="absolute inset-0 opacity-[0.05] z-0 pointer-events-none" style="background-image: 
-                linear-gradient(to right, rgba(0,0,0,0.1) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(0,0,0,0.1) 1px, transparent 1px);
-                background-size: 40px 40px;"></div>
-            <div class="max-w-7xl mx-auto relative z-10">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 lg:gap-16">
-                    <div id="join-the-initiative" class="bg-white/60 backdrop-blur-sm rounded-3xl p-6 md:p-8 lg:p-10 border border-gray-200/50 shadow-xl hover:shadow-2xl transition-shadow scroll-mt-24">
-                        <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 tracking-tighter">Join The Initiative</h2>
-                        <p class="text-base md:text-lg text-gray-600 mb-8">Join our initiative by following us on social media for future updates!</p>
-
+        <section class="bg-flat-white py-12 md:py-20 px-4 sm:px-6 md:px-10 lg:px-20">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-2xl mx-auto">
+                    <div id="join-the-initiative" class="bg-white border-2 border-gray-200 p-6 md:p-8 lg:p-10 scroll-mt-24">
+                        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 tracking-tighter">Join The Initiative</h2>
+                        <p class="text-base md:text-lg text-gray-600 mb-6">Join our initiative and follow us on <a class="underline text-[#be123c]" href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener">Instagram</a> for future updates!</p>
                         <form id="join-form" class="space-y-6">
                             <div>
                                 <label for="join-name" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Full Name</label>
-                                <input type="text" id="join-name" name="name" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base" placeholder="Enter your full name">
+                                <input type="text" id="join-name" name="name" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="Enter your full name">
                             </div>
-
                             <div>
                                 <label for="join-phone" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Phone Number</label>
-                                <input type="tel" id="join-phone" name="phone" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base" placeholder="(555) 123-4567">
+                                <input type="tel" id="join-phone" name="phone" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="(555) 123-4567">
                             </div>
-
                             <div>
                                 <label for="join-email" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Email Address</label>
-                                <input type="email" id="join-email" name="email" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base" placeholder="your.email@example.com">
+                                <input type="email" id="join-email" name="email" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="your.email@example.com">
                             </div>
-
-                            <button type="submit" class="w-full btn-primary text-base md:text-lg px-6 py-4 mt-4">Join Now</button>
+                            <div>
+                                <label for="join-interest" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">How would you like to get involved?</label>
+                                <select id="join-interest" name="interest" required class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white">
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="Start a Local OVRA Initiative">Start a Local OVRA Initiative</option>
+                                    <option value="Help Writing Legislature">Help Writing Legislature</option>
+                                    <option value="Hold a Menstrual Education Workshop">Hold a Menstrual Education Workshop</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="join-note" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Note (Optional)</label>
+                                <textarea id="join-note" name="note" rows="4" class="w-full px-4 py-3 border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base bg-white" placeholder="Tell us anything else we should know"></textarea>
+                            </div>
+                            <button type="submit" class="w-full btn-primary text-base md:text-lg px-6 py-4 mt-2">Join Now</button>
+                            <p class="form-status" role="status" aria-live="polite"></p>
                         </form>
                     </div>
+                </div>
 
-                    <!-- preorder -->
-                    <div class="bg-white/60 backdrop-blur-sm rounded-3xl p-6 md:p-8 lg:p-10 border border-gray-200/50 shadow-xl hover:shadow-2xl transition-shadow">
-                        <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 tracking-tighter">Preorder Pads</h2>
-                        <p class="text-base md:text-lg text-gray-600 mb-8">Preorder our sustainable pads to be the first to receive our eco-friendly pads</p>
-
-                        <form id="preorder-form" class="space-y-6">
-                            <div>
-                                <label for="preorder-name" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Full Name</label>
-                                <input type="text" id="preorder-name" name="name" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base" placeholder="Enter your full name">
-                            </div>
-
-                            <div>
-                                <label for="preorder-email" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Email Address</label>
-                                <input type="email" id="preorder-email" name="email" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base" placeholder="your.email@example.com">
-                            </div>
-
-                            <div>
-                                <label for="preorder-quantity" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Quantity</label>
-                                <input type="number" id="preorder-quantity" name="quantity" min="1" value="1" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base">
-                            </div>
-
-                            <div>
-                                <label for="preorder-address" class="block text-sm font-semibold text-gray-700 mb-2 uppercase tracking-wider">Shipping Address</label>
-                                <input type="text" id="preorder-address" name="location" required class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:border-pink-500 focus:outline-none transition-colors text-base" placeholder="123 Main St, New York, NY 12345 USA">
-                            </div>
-
-                            <button type="submit" class="w-full btn-secondary text-base md:text-lg px-6 py-4 mt-4">Preorder</button>
-                        </form>
+                <div class="mt-10 md:mt-14 bg-flat-tint border-2 border-gray-200 p-6 md:p-8 lg:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+                    <div>
+                        <h2 class="text-2xl md:text-4xl font-bold tracking-tighter mb-2">Stay Updated</h2>
+                        <p class="text-base md:text-lg text-gray-600 max-w-2xl">Follow us on Instagram to stay connected with our latest initiatives, impact stories, and opportunities to get involved in our mission.</p>
                     </div>
+                    <a href="https://www.instagram.com/ovra.health/" target="_blank" rel="noopener" class="inline-block"><button class="btn-secondary w-full md:w-auto">Follow @ovra.health</button></a>
                 </div>
             </div>
         </section>
@@ -260,7 +166,7 @@
                     <div class="space-y-4">
                         <h3 class="text-[#f5576c] font-bold text-3xl tracking-tighter">OVRA</h3>
                         <p class="text-gray-500 text-xs uppercase tracking-widest font-bold leading-none">Ovra Health LLC</p>
-                        <p class="text-gray-600 text-sm leding-relaxed max-w-xs">Advancing menstrual equity through sustainable and accessible pads, research, and advocacy</p>
+                        <p class="text-gray-600 text-sm leading-relaxed max-w-xs">Advancing menstrual equity through sustainable and accessible pads, research, and advocacy</p>
                     </div>
 
                     <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
@@ -268,12 +174,12 @@
                             <h4 class="font-bold text-gray-900 mb-4 uppercase text-xs tracking-wider">Contact</h4>
                             <ul class="space-y-3 text-gray-600 text-sm">
                                 <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>                            
+                                    <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                                     <a class="hover:text-pink-500 transition-colors" href="mailto:contact@ovra.health">contact@ovra.health</a>
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                                    <span class="hover:text-pink-500 transition-colors">Long Island, New York</span>
+                                    <span>Long Island, New York</span>
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <svg class="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -288,10 +194,13 @@
 
                         <div>
                             <h4 class="font-bold text-gray-900 mb-4 uppercase text-xs tracking-wider">Explore</h4>
-                            <ul  class="space-y-3 text-gray-600 text-sm">
-                                <li class="ml-5 list-disc"><a href="who-we-are.html" class="hover:text-pink-500 transition-colors">Who We Are</a></li>
+                            <ul class="space-y-3 text-gray-600 text-sm">
+                                <li class="ml-5 list-disc"><a href="our-story.html" class="hover:text-pink-500 transition-colors">About: Our Story</a></li>
+                                <li class="ml-5 list-disc"><a href="our-team.html" class="hover:text-pink-500 transition-colors">About: Our Team</a></li>
+                                <li class="ml-5 list-disc"><a href="programs.html" class="hover:text-pink-500 transition-colors">Programs</a></li>
                                 <li class="ml-5 list-disc"><a href="news-events.html" class="hover:text-pink-500 transition-colors">News & Events</a></li>
                                 <li class="ml-5 list-disc"><a href="get-involved.html" class="hover:text-pink-500 transition-colors">Get Involved</a></li>
+                                <li class="ml-5 list-disc"><a href="preorder.html" class="hover:text-pink-500 transition-colors">Preorder</a></li>
                                 <li class="ml-5 list-disc"><a href="ai.html" class="hover:text-pink-500 transition-colors">AI Expert</a></li>
                             </ul>
                         </div>
@@ -306,56 +215,6 @@
             </div>
         </footer>
 
-        <script type="module" src="script.js"></script>
-        <script>
-            (function() {
-                function setupMobileMenu() {
-                    const btn = document.getElementById('mobile-menu-button');
-                    const menu = document.getElementById('mobile-menu');
-                    
-                    if (!btn || !menu) {
-                        setTimeout(setupMobileMenu, 100);
-                        return;
-                    }
-                    
-                    const spans = btn.querySelectorAll('span');
-                    
-                    btn.addEventListener('click', function(e) {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        
-                        const isOpen = !menu.classList.contains('hidden');
-                        
-                        if (isOpen) {
-                            menu.classList.add('hidden');
-                            menu.classList.remove('translate-x-0');
-                            menu.classList.add('translate-x-full');
-                            document.body.style.overflow = '';
-                            if (spans.length >= 3) {
-                                spans[0].style.transform = '';
-                                spans[1].style.opacity = '';
-                                spans[2].style.transform = '';
-                            }
-                        } else {
-                            menu.classList.remove('hidden');
-                            menu.classList.remove('translate-x-full');
-                            menu.classList.add('translate-x-0');
-                            document.body.style.overflow = 'hidden';
-                            if (spans.length >= 3) {
-                                spans[0].style.transform = 'rotate(45deg) translateY(9px)';
-                                spans[1].style.opacity = '0';
-                                spans[2].style.transform = 'rotate(-45deg) translateY(-9px)';
-                            }
-                        }
-                    });
-                }
-                
-                if (document.readyState === 'loading') {
-                    document.addEventListener('DOMContentLoaded', setupMobileMenu);
-                } else {
-                    setupMobileMenu();
-                }
-            })();
-        </script>
+        <script src="script.js"></script>
     </body>
 </html>
